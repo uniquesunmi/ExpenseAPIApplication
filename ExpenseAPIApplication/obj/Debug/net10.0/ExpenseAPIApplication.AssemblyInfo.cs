@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExpenseAPIApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e70e040e4526cf8fa5876d113835a44c1b1034a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db34a654c5e035b038490f81fbe10baa8c9d8c76")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExpenseAPIApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExpenseAPIApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
