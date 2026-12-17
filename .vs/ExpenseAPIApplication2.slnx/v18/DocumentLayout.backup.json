@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\expenseapiapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\expenseapiapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\service\\contract\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\service\\contract\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\utilities\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\utilities\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\expenseapiapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\expenseapiapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -27,10 +35,6 @@
       "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\model\\categorytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\service\\contract\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\service\\contract\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,8 +47,8 @@
       "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|c:\\users\\guest user\\documents\\banking-console-app\\expenseapiapplication2\\expenseapiapplication\\migrations\\20261211090158_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3BFFBB5-A8E3-7F1B-0326-65A4CB17C100}|ExpenseAPIApplication\\ExpenseAPIApplication.csproj|solutionrelative:expenseapiapplication\\migrations\\20261211090158_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,33 +66,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "20261211090158_InitialMigration.cs",
-              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
-              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
-              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
-              "RelativeToolTip": "ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAgwCAAAAARAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Utilities\\Dto\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Utilities\\Dto\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Utilities\\Dto\\CategoryDto.cs",
+              "RelativeToolTip": "ExpenseAPIApplication\\Utilities\\Dto\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T09:01:59.204Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-11T14:00:09.299Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T11:05:31.827Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Program.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Program.cs",
@@ -96,12 +86,11 @@
               "RelativeToolTip": "ExpenseAPIApplication\\Program.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAwwBYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T10:32:53.879Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T10:32:53.879Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\appsettings.json",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\appsettings.json",
@@ -109,24 +98,23 @@
               "RelativeToolTip": "ExpenseAPIApplication\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-10T14:49:22.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T14:49:22.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
               "Title": "ICategoryService.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\Contract\\ICategoryService.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Service\\Contract\\ICategoryService.cs",
               "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\Contract\\ICategoryService.cs",
               "RelativeToolTip": "ExpenseAPIApplication\\Service\\Contract\\ICategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T10:54:24.853Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "ExpenseAPIApplication.csproj",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\ExpenseAPIApplication.csproj",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\ExpenseAPIApplication.csproj",
@@ -134,12 +122,48 @@
               "RelativeToolTip": "ExpenseAPIApplication\\ExpenseAPIApplication.csproj",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-10T10:20:22.573Z",
+              "WhenOpened": "2026-12-10T10:20:22.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Service\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\CategoryService.cs",
+              "RelativeToolTip": "ExpenseAPIApplication\\Service\\CategoryService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAiwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:51:31.894Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ExpenseAPIApplication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T11:05:31.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261211090158_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
+              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
+              "RelativeToolTip": "ExpenseAPIApplication\\Migrations\\20261211090158_InitialMigration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwCAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T09:01:59.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Model\\Category.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Model\\Category.cs",
@@ -151,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "CategoryType.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Model\\CategoryType.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Model\\CategoryType.cs",
@@ -163,7 +187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Expense.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Model\\Expense.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Model\\Expense.cs",
@@ -175,7 +199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "BaseEntity.cs",
               "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Model\\BaseEntity.cs",
               "RelativeDocumentMoniker": "ExpenseAPIApplication\\Model\\BaseEntity.cs",
@@ -184,18 +208,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T10:41:45.794Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\CategoryService.cs",
-              "RelativeDocumentMoniker": "ExpenseAPIApplication\\Service\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\Guest User\\Documents\\banking-console-app\\ExpenseAPIApplication2\\ExpenseAPIApplication\\Service\\CategoryService.cs",
-              "RelativeToolTip": "ExpenseAPIApplication\\Service\\CategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T10:51:31.894Z"
             }
           ]
         }
