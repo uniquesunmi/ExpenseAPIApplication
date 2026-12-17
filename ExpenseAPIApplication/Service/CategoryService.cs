@@ -10,7 +10,7 @@ public class CategoryService : ICategoryService
 
 {
     private readonly ApplicationDbContext _context;
-    private object await_context;
+  
 
     public CategoryService(ApplicationDbContext context)
     {
@@ -63,13 +63,32 @@ public class CategoryService : ICategoryService
 
     public async Task<IEnumerable<GetCategoryDto>> GetAllCategories()
     {
-       var categories =await _context.Categories
-            FirstorDefaultAsync(=> c.Id == categories);
+        var categories = await _context.Categories
+             .Select(c => new GetCategoryDto
+             {
+                 Id = c.Id,
+                 Name = c.Name,
+                 CategoryType = c.CategoryType,
+                 CreatedOn = c.CreatedOn,
+             }).ToListAsync();
+        return categories;
 
     }
 
-    public Task<bool> UpdateCategory(Guid categoryId, UpdateCategoryDto category)
+    public async Task<bool> UpdateCategory(Guid categoryId, UpdateCategoryDto categoryDto)
     {
-        throw new NotImplementedException();
+        var Category = await _context.Categories
+            .FirstOrDefaultAsync(c => c.Id == categoryId);
+        if (Category == null)
+        {
+            return false;
+        }
+        Category.Name = categoryDto.Name;
+        Category.CategoryType = categoryDto.CategoryType;
+        var result = await _context.SaveChangesAsync();
+
+
+        return result > 0;
+        
     }
 }

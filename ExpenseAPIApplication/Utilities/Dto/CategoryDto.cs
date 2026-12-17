@@ -11,7 +11,7 @@ public class GetCategoryDto
     public string Name { get; set; } = string.Empty;
     public CategoryType CategoryType { get; set; }
     public decimal TotalAmount { get; set; }
-    public DateTime CreatedOn { get; set; }
+    public DateTime CreatedOn { get; set; } 
     public bool IsDeleted { get; set; }
 }
 public class UpdateCategoryDto
