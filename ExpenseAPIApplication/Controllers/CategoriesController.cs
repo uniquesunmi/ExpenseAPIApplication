@@ -37,6 +37,10 @@ public class CategoriesController : ControllerBase
         return Ok(category);
     }
 
-    [Http]
+    [HttpPut("UpdateCategory")]
+    public async Task<IActionResult> EditCategory(Guid id, UpdateCategoryDto updateCategory)
+    {
+        return Ok(await _service.UpdateCategory(id, updateCategory));
+    }
 }
 
