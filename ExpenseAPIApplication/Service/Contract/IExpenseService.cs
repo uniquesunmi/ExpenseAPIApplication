@@ -1,6 +1,5 @@
-﻿namespace ExpenseAPIApplication.Service.Contract
+﻿namespace ExpenseAPIApplication.Service.Contract;
+
+public interface IExpenseService
 {
-    public interface IExpenseService
-    {
-    }
 }

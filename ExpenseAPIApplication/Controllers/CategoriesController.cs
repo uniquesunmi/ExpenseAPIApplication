@@ -42,5 +42,18 @@ public class CategoriesController : ControllerBase
     {
         return Ok(await _service.UpdateCategory(id, updateCategory));
     }
+
+    [HttpDelete("DeleteCategory/{id:guid}")]
+    public async Task<IActionResult> DeleteCategory(Guid id)
+    {
+        var result = await _service.DeleteCategory(id);
+
+        if (!result)
+        {
+            return NotFound("Category not found.");
+        }
+
+        return Ok("Category deleted successfully.");
+    }
 }
 

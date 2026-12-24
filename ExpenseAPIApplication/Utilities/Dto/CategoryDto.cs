@@ -13,6 +13,7 @@ public class GetCategoryDto
     public decimal TotalAmount { get; set; }
     public DateTime CreatedOn { get; set; } 
     public bool IsDeleted { get; set; }
+    public List<Expenses> Expenses { get; set; } = new List<Expenses>();
 }
 public class UpdateCategoryDto
 {
@@ -21,6 +22,5 @@ public class UpdateCategoryDto
     public decimal TotalAmount { get; set; }
     public DateTime CreatedOn { get; set; }
     public bool IsDeleted { get; set; }
-
-
 }
+ 
